@@ -1,0 +1,14 @@
+{
+  "books": [
+    {
+      "_id": "60ab683e-6112-4cf5-b9e4-59346e58798b",
+      "title": "efdasf",
+      "author": "adfasdf",
+      "genre": "sdafadsf",
+      "year": 2027,
+      "description": "",
+      "createdAt": "2026-02-11T16:44:46.511Z",
+      "updatedAt": "2026-02-11T16:44:46.511Z"
+    }
+  ]
+}

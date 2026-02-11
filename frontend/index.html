@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>📚 Book Catalogue - Your Digital Library</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Navigation Header -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="nav-brand">
+        <i class="fas fa-book-open"></i>
+        <span>BookHub</span>
+      </div>
+      <div class="nav-search">
+        <input 
+          type="text" 
+          id="searchInput" 
+          class="search-box" 
+          placeholder="Search books, authors, genres..."
+        >
+        <i class="fas fa-search search-icon"></i>
+      </div>
+      <button id="addBookBtn" class="btn-primary">
+        <i class="fas fa-plus"></i> Add Book
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Welcome to Your Digital Library</h1>
+      <p>Explore, organize, and manage your book collection with ease</p>
+    </div>
+  </section>
+
+  <!-- Main Container -->
+  <main class="container">
+    <!-- Stats Section -->
+    <div class="stats-container">
+      <div class="stat-card">
+        <i class="fas fa-book"></i>
+        <div>
+          <span class="stat-number" id="totalBooks">0</span>
+          <span class="stat-label">Books</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Books Grid -->
+    <div id="bookList" class="books-grid"></div>
+
+    <!-- Empty State -->
+    <div id="emptyState" class="empty-state">
+      <i class="fas fa-inbox"></i>
+      <h2>No books yet</h2>
+      <p>Start building your library by clicking the "Add Book" button</p>
+    </div>
+  </main>
+
+  <!-- Modal for Add/Edit Book -->
+  <div id="bookModal" class="modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2 id="modalTitle">Add Book</h2>
+        <span class="close"><i class="fas fa-times"></i></span>
+      </div>
+      <form id="bookForm">
+        <div class="form-group">
+          <label for="title">
+            <i class="fas fa-heading"></i> Title
+          </label>
+          <input type="text" id="title" placeholder="Enter book title" required>
+        </div>
+
+        <div class="form-group">
+          <label for="author">
+            <i class="fas fa-pen-fancy"></i> Author
+          </label>
+          <input type="text" id="author" placeholder="Enter author name" required>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="genre">
+              <i class="fas fa-tag"></i> Genre
+            </label>
+            <input type="text" id="genre" placeholder="e.g., Fiction, Mystery" required>
+          </div>
+          <div class="form-group">
+            <label for="year">
+              <i class="fas fa-calendar"></i> Year
+            </label>
+            <input type="number" id="year" min="1000" max="2099" placeholder="2024" required>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="description">
+            <i class="fas fa-align-left"></i> Description
+          </label>
+          <textarea id="description" placeholder="Add a brief description of the book..."></textarea>
+        </div>
+
+        <button type="submit" id="submitBtn" class="btn-submit">
+          <i class="fas fa-save"></i> Add Book
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
